@@ -11,7 +11,7 @@ import streamlit as st
 
 
 db = SQLDatabase.from_uri(
-    "postgresql+psycopg2://postgres:23451@localhost:5435/tasks_db"
+    "postgresql+psycopg2://rootname:password@localhost:port/tasks_db"
 )
 
 db.run("""
